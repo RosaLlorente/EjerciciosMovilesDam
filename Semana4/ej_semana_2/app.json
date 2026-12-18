@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ej_semana_2",
+    "slug": "ej_semana_2",
+    "version": "1.0.0",
+    "orientation": "auto",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {},
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

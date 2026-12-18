@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "rn_radio",
+    "slug": "rn_radio",
+    "version": "1.0.0",
+    "orientation": "auto",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+    }
+  }
+}

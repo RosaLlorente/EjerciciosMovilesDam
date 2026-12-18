@@ -1,0 +1,10 @@
+npx create-expo-app --template
+npx expo install @expo/vector-icons 
+npm install react-native-paper
+npm install react-native-safe-area-context
+npm install @react-native-picker/picker
+npm install json-server@0.17.4 
+npm install axios 
+npx expo install @react-native-async-storage/async-storage
+npx expo install @react-native-community/slider
+npx expo install expo-av

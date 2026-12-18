@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "ej_semana_7",
+    "slug": "ej_semana_7",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+    }
+  }
+}

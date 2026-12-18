@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "ej_semana_5",
+    "slug": "ej_semana_5",
+    "version": "1.0.0",
+    "orientation": "auto",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+    }
+  }
+}
